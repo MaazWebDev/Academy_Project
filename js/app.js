@@ -1,13 +1,7 @@
-/* ═══════════════════════════════════════════
-   Future Byte Academy — main.js
-   Loaded with defer so it never blocks render
-   ═══════════════════════════════════════════ */
 
 'use strict';
 
-/* ────────────────────────────────────────────
-   HAMBURGER MENU
-   ──────────────────────────────────────────── */
+
 function toggleMenu() {
   document.getElementById('hamburger').classList.toggle('open');
   document.getElementById('mobileMenu').classList.toggle('open');
@@ -15,10 +9,7 @@ function toggleMenu() {
 // Expose to inline onclick in HTML
 window.toggleMenu = toggleMenu;
 
-/* ────────────────────────────────────────────
-   NAVBAR SCROLL SHADOW
-   Passive + rAF-throttled — zero jank on scroll
-   ──────────────────────────────────────────── */
+
 (function initNavShadow() {
   const nav = document.querySelector('nav');
   let ticking = false;
@@ -66,10 +57,6 @@ document.querySelectorAll('.course-card').forEach(card => {
   }, { passive: true });
 });
 
-/* ────────────────────────────────────────────
-   SCROLL REVEAL
-   IntersectionObserver — GPU-friendly, no scroll listener
-   ──────────────────────────────────────────── */
 (function initScrollReveal() {
   const revealTargets = document.querySelectorAll(
     '.course-card, .testi-card, .earning-card, .freelance-inner'

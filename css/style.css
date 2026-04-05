@@ -1,8 +1,4 @@
-/* ═══════════════════════════════════════════
-   Future Byte Academy — styles.css
-   ═══════════════════════════════════════════ */
 
-/* ── CSS Variables ── */
 :root {
   --neon-cyan:   #00f5ff;
   --neon-purple: #bf00ff;
@@ -12,7 +8,6 @@
   --border-glow: rgba(0,245,255,0.3);
 }
 
-/* ── Reset ── */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
@@ -27,11 +22,6 @@ body {
 ::-webkit-scrollbar-track { background: #020510; }
 ::-webkit-scrollbar-thumb { background: var(--neon-cyan); border-radius: 2px; }
 
-/* ════════════════════════════════════════════
-   BACKGROUND LAYERS
-   ════════════════════════════════════════════ */
-
-/* Animated grid */
 .grid-bg {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background-image:
@@ -52,9 +42,6 @@ body {
   background-repeat: repeat;
 }
 
-/* ════════════════════════════════════════════
-   ORBS
-   ════════════════════════════════════════════ */
 .orb {
   position: absolute; border-radius: 50%; filter: blur(90px);
   pointer-events: none; z-index: 0;
@@ -82,9 +69,7 @@ body {
 @keyframes float2 { 0%,100%{transform:translate3d(0,0,0)} 50%{transform:translate3d(-30px,50px,0)} }
 @keyframes float3 { 0%,100%{transform:translate3d(0,0,0)} 50%{transform:translate3d(20px,-40px,0)} }
 
-/* ════════════════════════════════════════════
-   NAVBAR
-   ════════════════════════════════════════════ */
+
 nav {
   position: fixed; top: 0; width: 100%; z-index: 100;
   background: rgba(2,5,16,0.96);
@@ -143,9 +128,6 @@ nav {
 }
 .mobile-menu.open { max-height: 320px; }
 
-/* ════════════════════════════════════════════
-   HERO
-   ════════════════════════════════════════════ */
 .hero {
   min-height: 100vh; display: flex; align-items: center; justify-content: center;
   text-align: center; padding: 7rem 1.5rem 4rem;
@@ -239,9 +221,6 @@ nav {
 .stat-num   { font-family: 'Orbitron', sans-serif; font-size: 1.6rem; font-weight: 900; color: var(--neon-cyan); }
 .stat-label { font-size: .75rem; color: #64748b; letter-spacing: .06em; text-transform: uppercase; margin-top: .2rem; }
 
-/* ════════════════════════════════════════════
-   SECTION SHARED TYPOGRAPHY
-   ════════════════════════════════════════════ */
 .section-eyebrow {
   font-family: 'Orbitron', sans-serif; font-size: .65rem;
   letter-spacing: .2em; text-transform: uppercase;
@@ -254,9 +233,7 @@ nav {
 }
 .section-sub { color: #64748b; font-size: .95rem; margin-top: .8rem; }
 
-/* ════════════════════════════════════════════
-   COURSES
-   ════════════════════════════════════════════ */
+
 #courses { padding: 6rem 1.5rem; position: relative; }
 
 .course-card {
