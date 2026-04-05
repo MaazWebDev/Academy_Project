@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Future Byte Academy</title>
+  <link rel="shortcut icon" href="images/FUTURE BYTE ACADEMY (5).png" type="image/x-icon">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"/>
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/></noscript>
+
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<div class="grid-bg"></div>
+<div class="noise"></div>
+
+<nav>
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex items-center justify-between h-16">
+
+      <a href="#" class="nav-logo flex items-center gap-2">
+        <img src="images/FUTURE BYTE ACADEMY (5).png" alt="" width="45px">
+        <span>
+          <span class="logo-byte">FUTURE BYTE</span>
+          <span class="logo-academy" style="font-weight:400"> ACADEMY</span>
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7">
+        <a href="#courses"      class="nav-link">Courses</a>
+        <a href="#freelancing"  class="nav-link">Freelancing</a>
+        <a href="#testimonials" class="nav-link">Students</a>
+        <a href="#cta"          class="nav-link">Contact</a>
+      </div>
+
+      <div class="hidden md:flex items-center gap-3">
+        <button class="nav-link text-sm" onclick="openModal()">
+          <i class="fas fa-comment-dots mr-1"></i> Ask Us
+        </button>
+        <button class="btn-join" onclick="location.href='#cta'"><span>JOIN NOW</span></button>
+      </div>
+
+      <div class="md:hidden hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="flex flex-col px-6 py-4 gap-4">
+      <a href="#courses"      class="nav-link text-sm" onclick="toggleMenu()">Courses</a>
+      <a href="#freelancing"  class="nav-link text-sm" onclick="toggleMenu()">Freelancing</a>
+      <a href="#testimonials" class="nav-link text-sm" onclick="toggleMenu()">Students</a>
+      <a href="#cta"          class="nav-link text-sm" onclick="toggleMenu()">Contact</a>
+      <button class="nav-link text-sm self-start" onclick="toggleMenu();openModal()">
+        <i class="fas fa-comment-dots mr-1"></i> Ask Us
+      </button>
+      <button class="btn-join self-start mt-1"><span>JOIN NOW</span></button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="relative z-10 max-w-3xl mx-auto">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Enrollments Open — Batch 2026
+    </div>
+
+    <h1 class="hero-title">
+      <span class="title-line1">BUILD THE</span>
+      <span class="title-highlight">DIGITAL FUTURE</span>
+    </h1>
+
+    <p class="hero-sub">
+      Master in-demand tech skills with expert mentors. From Python to Web Dev — launch your freelance career in just 3 months.
+    </p>
+
+    <div class="hero-ctas">
+      <button class="btn-primary"   onclick="location.href='#courses'">EXPLORE COURSES</button>
+      <button class="btn-secondary" onclick="location.href='#freelancing'">FREELANCE TRACK →</button>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num">1200+</div><div class="stat-label">Students Trained</div></div>
+      <div class="stat-item"><div class="stat-num">95%</div><div class="stat-label">Job Placement</div></div>
+      <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">Expert Courses</div></div>
+      <div class="stat-item"><div class="stat-num">$50k+</div><div class="stat-label">Student Earnings</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <p class="section-eyebrow">// CURRICULUM</p>
+      <h2 class="section-title">Courses That <span style="color:var(--neon-cyan)">Pay Off</span></h2>
+      <p class="section-sub max-w-md mx-auto">Practical, project-based learning designed to get you earning — not just learning.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="course-card card-python">
+        <div class="card-icon-wrap"><i class="fab fa-python card-icon"></i></div>
+        <div class="card-title">Python Development</div>
+        <p class="card-desc">From syntax fundamentals to automation scripts, data analysis, and AI tools. Build real projects from day one.</p>
+        <div class="card-tags">
+          <span class="card-tag">Automation</span>
+          <span class="card-tag">Data Science</span>
+          <span class="card-tag">AI Tools</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-duration"><i class="far fa-clock mr-1"></i>6 Months</span>
+          <a href="https://wa.me/923713582306?text=Hi!%20I%20want%20to%20enroll%20in%20the%20Python%20Development%20course."
+             target="_blank" class="card-enroll" style="color:#60a5fa;text-decoration:none">
+            ENROLL <i class="fas fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="course-card card-web">
+        <div style="position:absolute;top:1rem;right:1rem;font-size:.6rem;font-family:'Orbitron',sans-serif;background:rgba(168,85,247,.2);color:#c084fc;padding:.2rem .6rem;border-radius:20px;border:1px solid rgba(168,85,247,.3)">POPULAR</div>
+        <div class="card-icon-wrap"><i class="fas fa-code card-icon"></i></div>
+        <div class="card-title">Web Development</div>
+        <p class="card-desc">HTML, CSS, JavaScript, React and beyond. Build stunning, responsive websites and web apps clients will love.</p>
+        <div class="card-tags">
+          <span class="card-tag">HTML/CSS</span>
+          <span class="card-tag">JavaScript</span>
+          <span class="card-tag">React</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-duration"><i class="far fa-clock mr-1"></i>6 Months</span>
+          <a href="https://wa.me/923713582306?text=Hi!%20I%20want%20to%20enroll%20in%20the%20Python%20Development%20course."
+             target="_blank" class="card-enroll" style="color:#c084fc;text-decoration:none">
+            ENROLL <i class="fas fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="course-card card-office">
+        <div class="card-icon-wrap"><i class="fas fa-file-excel card-icon"></i></div>
+        <div class="card-title">MS Office Suite</div>
+        <p class="card-desc">Excel, Word, PowerPoint & Outlook mastery. Unlock data analysis, dashboards, and corporate productivity tools.</p>
+        <div class="card-tags">
+          <span class="card-tag">Excel</span>
+          <span class="card-tag">PowerPoint</span>
+          <span class="card-tag">Word</span>
+        </div>
+        <div class="card-footer">
+          <span class="card-duration"><i class="far fa-clock mr-1"></i>8 + 4 Weeks</span>
+          <a href="https://wa.me/923713582306?text=Hi!%20I%20want%20to%20enroll%20in%20the%20Python%20Development%20course."
+             target="_blank" class="card-enroll" style="color:#4ade80;text-decoration:none">
+            ENROLL <i class="fas fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="freelancing">
+  <div class="freelance-inner">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="section-eyebrow">// EARN ONLINE</p>
+        <h2 class="section-title mb-4">Freelancing <span style="color:var(--neon-green)">Module</span></h2>
+        <p style="color:#64748b;font-size:.92rem;line-height:1.75;margin-bottom:1.8rem">
+          Every course includes a dedicated freelancing module. Learn to build a standout profile, land your first client, write killer proposals, and scale to $1000+/month — all before you graduate.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-6">
+          <div class="platform-badge badge-fiverr"><i class="fas fa-leaf"></i> Fiverr</div>
+          <div class="platform-badge badge-upwork"><i class="fas fa-briefcase"></i> Upwork</div>
+        </div>
+        <ul style="color:#94a3b8;font-size:.85rem;line-height:2">
+          <li><i class="fas fa-check-circle mr-2" style="color:var(--neon-green)"></i>Profile setup &amp; gig creation workshop</li>
+          <li><i class="fas fa-check-circle mr-2" style="color:var(--neon-green)"></i>Proposal writing masterclass</li>
+          <li><i class="fas fa-check-circle mr-2" style="color:var(--neon-green)"></i>Pricing strategy &amp; client communication</li>
+          <li><i class="fas fa-check-circle mr-2" style="color:var(--neon-green)"></i>Real project walkthroughs with mentor</li>
+        </ul>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="earning-card"><div class="earning-num">$500</div><div class="earning-label">Avg. First Month</div></div>
+        <div class="earning-card"><div class="earning-num">2 Wks</div><div class="earning-label">To First Client</div></div>
+        <div class="earning-card"><div class="earning-num">340+</div><div class="earning-label">Active Freelancers</div></div>
+        <div class="earning-card"><div class="earning-num">$50K</div><div class="earning-label">Community Earnings</div></div>
+        <div class="earning-card col-span-2" style="background:rgba(0,255,136,.04);border-color:rgba(0,255,136,.15)">
+          <div class="earning-num" style="color:var(--neon-green)">100%</div>
+          <div class="earning-label">of graduates attempt freelancing</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="section-eyebrow">// STUDENT STORIES</p>
+      <h2 class="section-title">Real <span style="color:var(--neon-cyan)">Results</span></h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">I landed my first Fiverr order within 10 days of completing the Web Dev course. The freelancing module is pure gold.</p>
+        <div class="flex items-center gap-3">
+          <div class="testi-avatar">AK</div>
+          <div><div class="testi-name">Ayesha Khan</div><div class="testi-role">Web Developer · Fiverr Top Rated</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">Python automation turned me from a regular office worker into someone who builds tools for entire teams. Future Byte changed my life.</p>
+        <div class="flex items-center gap-3">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,var(--neon-purple),#ff3cac)">ZA</div>
+          <div><div class="testi-name">Zain Ahmed</div><div class="testi-role">Python Dev · Remote Full-Time</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">MS Office course helped me get a corporate job in 2 weeks. The Excel dashboards I built blew the interviewer away.</p>
+        <div class="flex items-center gap-3">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,var(--neon-green),#00c4a0)">SR</div>
+          <div><div class="testi-name">Sara Raza</div><div class="testi-role">Data Analyst · KPMG</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="cta-glow"></div>
+  <div class="relative z-10 max-w-xl mx-auto">
+    <p class="section-eyebrow mb-4">// START TODAY</p>
+    <h2 class="section-title mb-4">Ready to <span style="color:var(--neon-cyan)">Level Up?</span></h2>
+    <p style="color:#64748b;font-size:.95rem;margin-bottom:2.5rem;line-height:1.7">
+      Limited seats per batch. Join thousands of students already building their digital careers.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+      <button class="btn-primary" onclick="window.open('https://wa.me/923713582306?text=Hi!%20I%20want%20to%20enroll%20in%20the%20Python%20Development%20course.','_blank')">
+        <i class="fab fa-whatsapp mr-2"></i>ENROLL VIA WHATSAPP
+      </button>
+    </div>
+    <p style="color:#334155;font-size:.75rem;margin-top:1.2rem">
+      <i class="fas fa-lock mr-1"></i>No credit card required · Free orientation class
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
+    <div class="nav-logo text-sm"><span class="logo-byte">FUTURE BYTE</span> <span class="logo-academy">ACADEMY</span></div>
+    <div>© 2025 Future Byte Academy · All rights reserved</div>
+    <div class="flex gap-4">
+      <a href="#" style="color:#475569;font-size:.85rem" class="hover:text-cyan-400 transition-colors"><i class="fab fa-instagram"></i></a>
+      <a href="#" style="color:#475569;font-size:.85rem" class="hover:text-cyan-400 transition-colors"><i class="fab fa-facebook"></i></a>
+      <a href="#" style="color:#475569;font-size:.85rem" class="hover:text-cyan-400 transition-colors"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923713582306?text=Hi!%20I%20want%20to%20enroll%20in%20the%20Python%20Development%20course." target="_blank" class="wa-fab" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<div id="askModal" class="modal-overlay" onclick="handleOverlayClick(event)">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+    <button class="modal-close" onclick="closeModal()" aria-label="Close">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <div class="modal-header">
+      <div class="modal-icon"><i class="fas fa-comment-dots"></i></div>
+      <h2 class="modal-title" id="modalTitle">Ask Us Anything</h2>
+      <p class="modal-sub">Fill in the form and we'll reply to your email within 24 hours.</p>
+    </div>
+
+    <form id="askForm"
+          action="https://formspree.io/f/mlgooavy"
+          method="POST"
+          onsubmit="handleSubmit(event)">
+
+      <div class="form-group">
+        <label class="form-label" for="userName">
+          <i class="fas fa-user mr-1"></i> Your Name
+        </label>
+        <input type="text" id="userName" name="name"
+               class="form-input" placeholder="e.g. Ahmed Khan"
+               required autocomplete="name"/>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="userEmail">
+          <i class="fas fa-envelope mr-1"></i> Email Address
+        </label>
+        <input type="email" id="userEmail" name="email"
+               class="form-input" placeholder="e.g. ahmed@gmail.com"
+               required autocomplete="email"/>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="userMessage">
+          <i class="fas fa-pen mr-1"></i> Message
+        </label>
+        <textarea id="userMessage" name="message"
+                  class="form-input form-textarea"
+                  placeholder="Ask about courses, fees, schedule…"
+                  rows="4" required></textarea>
+      </div>
+
+      <input type="hidden" name="_replyto" value="futurebyteacademy@gmail.com"/>
+      <input type="hidden" name="_subject" value="New enquiry from Future Byte Academy website"/>
+
+      <button type="submit" class="form-submit" id="submitBtn">
+        <span id="submitText"><i class="fas fa-paper-plane mr-2"></i>Send Message</span>
+        <span id="submitSpinner" style="display:none">
+          <i class="fas fa-circle-notch fa-spin mr-2"></i>Sending…
+        </span>
+      </button>
+    </form>
+
+    <div id="formSuccess" class="form-success" style="display:none">
+      <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+      <h3 class="success-title">Message Sent!</h3>
+      <p class="success-sub">We'll get back to you at your email As soon as Possible</p>
+      <button class="form-submit mt-4" onclick="closeModal()">Close</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/app.js" defer></script>
+
+</body>
+</html>
