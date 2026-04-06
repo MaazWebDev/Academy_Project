@@ -1,0 +1,24 @@
+{
+  "name": "futurebyteacademy",
+  "version": "1.0.0",
+  "description": "Future Byte Academy - Tech Education Platform",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaazWebDev/Academy_Project.git"
+  },
+  "keywords": [
+    "education",
+    "academy",
+    "tech",
+    "courses"
+  ],
+  "author": "Future Byte Academy",
+  "license": "ISC"
+}
